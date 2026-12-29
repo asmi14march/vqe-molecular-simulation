@@ -236,7 +236,7 @@ tests/            correctness tests (run in CI)
 
 ```bibtex
 @software{vqechem2026,
-  author = {Mahnoori, Aman},
+  author = {Mhatre, Asmi},
   title  = {Quantum-Classical Simulation of Molecular Electronic Structure Using Variational Quantum Algorithms},
   year   = {2026},
   url    = {https://github.com/A669-TECH/vqe-molecular-simulation}
